@@ -47,12 +47,12 @@ Total: **55,896** lines of code across **188** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 1 | 0 | 2 | 0 | 18 |
-| last60d | 2026-09-29 | 2 | 3 | 0 | 2 | 0 | 54 |
-| 90d | 2026-08-30 | 2 | 4 | 0 | 3 | 0 | 56 |
-| last180d | 2026-06-01 | 4 | 11 | 0 | 4 | 0 | 73 |
-| 360d | 2025-12-03 | 6 | 13 | 0 | 5 | 0 | 82 |
-| last720d | 2024-12-08 | 10 | 15 | 0 | 10 | 0 | 115 |
+| 30d | 2026-10-30 | 1 | 1 | 0 | 2 | 0 | 0 |
+| last60d | 2026-09-30 | 2 | 3 | 0 | 2 | 0 | 54 |
+| 90d | 2026-08-31 | 2 | 4 | 0 | 3 | 0 | 54 |
+| last180d | 2026-06-02 | 4 | 11 | 0 | 4 | 0 | 73 |
+| 360d | 2025-12-04 | 6 | 13 | 0 | 5 | 0 | 82 |
+| last720d | 2024-12-09 | 10 | 15 | 0 | 10 | 0 | 112 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:11:29Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:36:09Z._
