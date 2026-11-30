@@ -14,12 +14,12 @@ x install sqlean
 
 ## Code insight
 
-Total: **55,896** lines of code across **188** files in the top 5 languages.
+Total: **55,880** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 47,043 | 10,559 | 7,741 | 125 |
-| CHeader | 4,946 | 1,830 | 1,157 | 48 |
+| C | 47,034 | 10,564 | 7,741 | 125 |
+| CHeader | 4,939 | 1,830 | 1,157 | 48 |
 | Sql | 3,638 | 779 | 292 | 13 |
 | Makefile | 193 | 46 | 48 | 1 |
 | Sh | 56 | 22 | 10 | 1 |
@@ -31,38 +31,38 @@ Total: **55,896** lines of code across **188** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.29.0` (2026-10-31)
-- **Last commit**: 2026-10-31
+- **Latest**: `0.29.1` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,398 · **Forks**: 161 · **Open issues**: 119 · **Contributors**: 29
+- **Stars**: 4,397 · **Forks**: 161 · **Open issues**: 119 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 41 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 0 · **Commits**: 426
+- **Releases**: 73 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 0 · **Commits**: 429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 1 | 0 | 2 | 0 | 0 |
-| last60d | 2026-09-30 | 2 | 3 | 0 | 2 | 0 | 54 |
-| 90d | 2026-08-31 | 2 | 4 | 0 | 3 | 0 | 54 |
-| last180d | 2026-06-02 | 4 | 11 | 0 | 4 | 0 | 73 |
-| 360d | 2025-12-04 | 6 | 13 | 0 | 5 | 0 | 82 |
-| last720d | 2024-12-09 | 10 | 15 | 0 | 10 | 0 | 112 |
+| 30d | 2026-10-31 | 2 | 1 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-01 | 3 | 4 | 0 | 2 | 0 | 57 |
+| 90d | 2026-09-01 | 3 | 4 | 0 | 3 | 0 | 57 |
+| last180d | 2026-06-03 | 5 | 12 | 0 | 4 | 0 | 76 |
+| 360d | 2025-12-05 | 7 | 14 | 0 | 5 | 0 | 85 |
+| last720d | 2024-12-10 | 11 | 16 | 0 | 10 | 0 | 115 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-linux-arm64.zip) | 660.7 KiB | `native/linux/arm64` |
-| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-linux-x64.zip) | 654.2 KiB | `other` |
-| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-macos-arm64.zip) | 507.3 KiB | `native/darwin/arm64` |
-| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-macos-x64.zip) | 523.5 KiB | `native/darwin/x64` |
-| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.0/sqlean-win-x64.zip) | 729.2 KiB | `other` |
+| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-arm64.zip) | 660.7 KiB | `native/linux/arm64` |
+| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-x64.zip) | 654.2 KiB | `other` |
+| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-arm64.zip) | 507.3 KiB | `native/darwin/arm64` |
+| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-x64.zip) | 523.5 KiB | `native/darwin/x64` |
+| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-win-x64.zip) | 729.1 KiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:36:09Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:52:41Z._
