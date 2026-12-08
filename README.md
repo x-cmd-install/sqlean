@@ -32,27 +32,27 @@ Total: **55,880** lines of code across **188** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.29.1` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,398 · **Forks**: 161 · **Open issues**: 119 · **Contributors**: 29
+- **Stars**: 4,399 · **Forks**: 161 · **Open issues**: 119 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 0 · **Commits**: 429
+- **Releases**: 73 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 0 · **Commits**: 430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 1 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 4 | 0 | 2 | 0 | 0 |
-| 90d | 2026-09-07 | 3 | 4 | 0 | 2 | 0 | 0 |
-| last180d | 2026-06-09 | 5 | 12 | 0 | 3 | 0 | 0 |
-| 360d | 2025-12-11 | 7 | 14 | 0 | 5 | 0 | 0 |
-| last720d | 2024-12-16 | 11 | 16 | 0 | 9 | 0 | 115 |
+| 30d | 2026-11-08 | 1 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-09 | 3 | 4 | 0 | 2 | 0 | 58 |
+| 90d | 2026-09-09 | 3 | 4 | 0 | 2 | 0 | 58 |
+| last180d | 2026-06-11 | 5 | 11 | 0 | 3 | 0 | 74 |
+| 360d | 2025-12-13 | 7 | 14 | 0 | 5 | 0 | 86 |
+| last720d | 2024-12-18 | 11 | 16 | 0 | 9 | 0 | 116 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:35Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:51:46Z._
