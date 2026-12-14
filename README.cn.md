@@ -14,14 +14,14 @@ x install sqlean
 
 ## 代码洞察
 
-合计: **55,880** 行代码（覆盖前 5 种语言、共 **188** 个文件）。
+合计: **57,925** 行代码（覆盖前 5 种语言、共 **204** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 47,034 | 10,564 | 7,741 | 125 |
-| CHeader | 4,939 | 1,830 | 1,157 | 48 |
-| Sql | 3,638 | 779 | 292 | 13 |
-| Makefile | 193 | 46 | 48 | 1 |
+| C | 48,746 | 10,868 | 7,965 | 137 |
+| CHeader | 5,019 | 1,892 | 1,206 | 51 |
+| Sql | 3,882 | 855 | 304 | 14 |
+| Makefile | 202 | 49 | 48 | 1 |
 | Sh | 56 | 22 | 10 | 1 |
 
 ## 源代码
@@ -31,38 +31,38 @@ x install sqlean
 
 ## 发布
 
-- **最新版本**: `0.29.1` (2026-11-29)
-- **最近提交**: 2026-12-08
+- **最新版本**: `0.30.0` (2026-12-13)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 4,399 · **Fork**: 160 · **开放 issue**: 120 · **贡献者**: 29
+- **Star**: 4,401 · **Fork**: 160 · **开放 issue**: 120 · **贡献者**: 29
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 42 · **开放 PR**: 0 · **已关闭 issue**: 119 · **开放 issue**: 1 · **提交数**: 430
+- **发布数**: 74 · **已合并 PR**: 43 · **开放 PR**: 0 · **已关闭 issue**: 119 · **开放 issue**: 1 · **提交数**: 431
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 1 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-14 | 3 | 3 | 0 | 2 | 1 | 55 |
-| 90d | 2026-09-14 | 3 | 4 | 0 | 2 | 1 | 58 |
-| last180d | 2026-06-16 | 4 | 11 | 0 | 3 | 1 | 74 |
-| 360d | 2025-12-18 | 7 | 14 | 0 | 5 | 1 | 86 |
-| last720d | 2024-12-23 | 11 | 16 | 0 | 9 | 1 | 116 |
+| 30d | 2026-11-14 | 2 | 2 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-15 | 3 | 4 | 0 | 2 | 1 | 56 |
+| 90d | 2026-09-15 | 4 | 5 | 0 | 2 | 1 | 59 |
+| last180d | 2026-06-17 | 5 | 12 | 0 | 3 | 1 | 75 |
+| 360d | 2025-12-19 | 8 | 15 | 0 | 5 | 1 | 87 |
+| last720d | 2024-12-24 | 12 | 17 | 0 | 9 | 1 | 117 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-arm64.zip) | 660.7 KiB | `native/linux/arm64` |
-| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-x64.zip) | 654.2 KiB | `other` |
-| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-arm64.zip) | 507.3 KiB | `native/darwin/arm64` |
-| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-x64.zip) | 523.5 KiB | `native/darwin/x64` |
-| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-win-x64.zip) | 729.1 KiB | `other` |
+| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-arm64.zip) | 687.8 KiB | `native/linux/arm64` |
+| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-x64.zip) | 681.0 KiB | `other` |
+| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-arm64.zip) | 528.1 KiB | `native/darwin/arm64` |
+| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip) | 544.5 KiB | `native/darwin/x64` |
+| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-win-x64.zip) | 761.3 KiB | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ sqlean 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:02:33Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:27:34Z._

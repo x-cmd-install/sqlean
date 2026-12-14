@@ -14,14 +14,14 @@ x install sqlean
 
 ## Code insight
 
-Total: **55,880** lines of code across **188** files in the top 5 languages.
+Total: **57,925** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 47,034 | 10,564 | 7,741 | 125 |
-| CHeader | 4,939 | 1,830 | 1,157 | 48 |
-| Sql | 3,638 | 779 | 292 | 13 |
-| Makefile | 193 | 46 | 48 | 1 |
+| C | 48,746 | 10,868 | 7,965 | 137 |
+| CHeader | 5,019 | 1,892 | 1,206 | 51 |
+| Sql | 3,882 | 855 | 304 | 14 |
+| Makefile | 202 | 49 | 48 | 1 |
 | Sh | 56 | 22 | 10 | 1 |
 
 ## Source
@@ -31,38 +31,38 @@ Total: **55,880** lines of code across **188** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.29.1` (2026-11-29)
-- **Last commit**: 2026-12-08
+- **Latest**: `0.30.0` (2026-12-13)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,399 · **Forks**: 160 · **Open issues**: 120 · **Contributors**: 29
+- **Stars**: 4,401 · **Forks**: 160 · **Open issues**: 120 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 42 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 1 · **Commits**: 430
+- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 1 · **Commits**: 431
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 1 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-14 | 3 | 3 | 0 | 2 | 1 | 55 |
-| 90d | 2026-09-14 | 3 | 4 | 0 | 2 | 1 | 58 |
-| last180d | 2026-06-16 | 4 | 11 | 0 | 3 | 1 | 74 |
-| 360d | 2025-12-18 | 7 | 14 | 0 | 5 | 1 | 86 |
-| last720d | 2024-12-23 | 11 | 16 | 0 | 9 | 1 | 116 |
+| 30d | 2026-11-14 | 2 | 2 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-15 | 3 | 4 | 0 | 2 | 1 | 56 |
+| 90d | 2026-09-15 | 4 | 5 | 0 | 2 | 1 | 59 |
+| last180d | 2026-06-17 | 5 | 12 | 0 | 3 | 1 | 75 |
+| 360d | 2025-12-19 | 8 | 15 | 0 | 5 | 1 | 87 |
+| last720d | 2024-12-24 | 12 | 17 | 0 | 9 | 1 | 117 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-arm64.zip) | 660.7 KiB | `native/linux/arm64` |
-| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-linux-x64.zip) | 654.2 KiB | `other` |
-| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-arm64.zip) | 507.3 KiB | `native/darwin/arm64` |
-| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-macos-x64.zip) | 523.5 KiB | `native/darwin/x64` |
-| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.29.1/sqlean-win-x64.zip) | 729.1 KiB | `other` |
+| [sqlean-linux-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-arm64.zip) | 687.8 KiB | `native/linux/arm64` |
+| [sqlean-linux-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-x64.zip) | 681.0 KiB | `other` |
+| [sqlean-macos-arm64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-arm64.zip) | 528.1 KiB | `native/darwin/arm64` |
+| [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip) | 544.5 KiB | `native/darwin/x64` |
+| [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-win-x64.zip) | 761.3 KiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:02:33Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:27:34Z._
