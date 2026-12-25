@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 697358,
       "digest": "sha256:33b73ddc3fa4391fa3b863cb8aa003ec0c5e2c1e7aa3a80fef66311f948ab648",
-      "download_count": 125,
+      "download_count": 145,
       "created_at": "2026-12-13T20:21:24Z",
       "updated_at": "2026-12-13T20:21:24Z",
       "browser_download_url": "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-linux-x64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 540756,
       "digest": "sha256:a4d0e80368fe0887cffc5f5c5b7cc06924f8ad5ae8faec0e97ae43ad5e59aba1",
-      "download_count": 108,
+      "download_count": 110,
       "created_at": "2026-12-13T20:21:11Z",
       "updated_at": "2026-12-13T20:21:12Z",
       "browser_download_url": "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-arm64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 557614,
       "digest": "sha256:d4760c1d35a8c6baec0ee051ae5bfa7b5272f03509deec00069613690a87d1fc",
-      "download_count": 72,
+      "download_count": 75,
       "created_at": "2026-12-13T20:21:11Z",
       "updated_at": "2026-12-13T20:21:12Z",
       "browser_download_url": "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 779601,
       "digest": "sha256:d1cce019539face7f529985fb224687cfb510f4db72b5785277fb0bfe77e6652",
-      "download_count": 200,
+      "download_count": 209,
       "created_at": "2026-12-13T20:21:14Z",
       "updated_at": "2026-12-13T20:21:14Z",
       "browser_download_url": "https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-win-x64.zip"
