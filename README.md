@@ -14,13 +14,13 @@ x install sqlean
 
 ## Code insight
 
-Total: **57,925** lines of code across **204** files in the top 5 languages.
+Total: **57,994** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 48,746 | 10,868 | 7,965 | 137 |
+| C | 48,799 | 10,875 | 7,974 | 137 |
 | CHeader | 5,019 | 1,892 | 1,206 | 51 |
-| Sql | 3,882 | 855 | 304 | 14 |
+| Sql | 3,898 | 857 | 304 | 14 |
 | Makefile | 202 | 49 | 48 | 1 |
 | Sh | 56 | 22 | 10 | 1 |
 
@@ -32,27 +32,27 @@ Total: **57,925** lines of code across **204** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.30.0` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-24
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,407 · **Forks**: 161 · **Open issues**: 120 · **Contributors**: 29
+- **Stars**: 4,407 · **Forks**: 161 · **Open issues**: 121 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 120 · **Open issues**: 0 · **Commits**: 431
+- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 432
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 2 | 0 | 1 | 0 | 5 |
-| last60d | 2026-10-25 | 3 | 3 | 0 | 3 | 0 | 29 |
-| 90d | 2026-09-25 | 4 | 5 | 0 | 3 | 0 | 59 |
-| last180d | 2026-06-27 | 5 | 12 | 0 | 4 | 0 | 75 |
-| 360d | 2025-12-29 | 8 | 15 | 0 | 5 | 0 | 87 |
-| last720d | 2025-01-03 | 12 | 17 | 0 | 9 | 0 | 117 |
+| 30d | 2026-11-25 | 2 | 2 | 0 | 2 | 0 | 6 |
+| last60d | 2026-10-26 | 3 | 3 | 0 | 4 | 0 | 30 |
+| 90d | 2026-09-26 | 4 | 5 | 0 | 4 | 0 | 60 |
+| last180d | 2026-06-28 | 5 | 12 | 0 | 5 | 0 | 76 |
+| 360d | 2025-12-30 | 8 | 15 | 0 | 6 | 0 | 88 |
+| last720d | 2025-01-04 | 12 | 17 | 0 | 10 | 0 | 118 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:58:18Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:12:57Z._
