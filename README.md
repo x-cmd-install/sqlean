@@ -37,22 +37,22 @@ Total: **57,994** lines of code across **204** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,407 · **Forks**: 161 · **Open issues**: 121 · **Contributors**: 29
+- **Stars**: 4,408 · **Forks**: 162 · **Open issues**: 121 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 432
+- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 1 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 432
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 2 | 0 | 2 | 0 | 6 |
-| last60d | 2026-10-28 | 3 | 3 | 0 | 4 | 0 | 30 |
-| 90d | 2026-09-28 | 4 | 5 | 0 | 4 | 0 | 60 |
-| last180d | 2026-06-30 | 5 | 12 | 0 | 5 | 0 | 76 |
-| 360d | 2026-01-01 | 8 | 15 | 0 | 6 | 0 | 88 |
-| last720d | 2025-01-06 | 12 | 17 | 0 | 10 | 0 | 117 |
+| 30d | 2026-11-28 | 2 | 2 | 1 | 2 | 0 | 3 |
+| last60d | 2026-10-29 | 3 | 3 | 1 | 4 | 0 | 6 |
+| 90d | 2026-09-29 | 4 | 5 | 1 | 4 | 0 | 60 |
+| last180d | 2026-07-01 | 5 | 12 | 1 | 5 | 0 | 76 |
+| 360d | 2026-01-02 | 8 | 15 | 1 | 6 | 0 | 88 |
+| last720d | 2025-01-07 | 12 | 17 | 1 | 10 | 0 | 117 |
 
 ## Release assets
 
@@ -64,6 +64,10 @@ Total: **57,994** lines of code across **204** files in the top 5 languages.
 | [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip) | 544.5 KiB | `native/darwin/x64` |
 | [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-win-x64.zip) | 761.3 KiB | `other` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/sqlean). **1** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sqlean` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -73,4 +77,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:34:02Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:31:21Z._
