@@ -14,13 +14,13 @@ x install sqlean
 
 ## Code insight
 
-Total: **57,994** lines of code across **204** files in the top 5 languages.
+Total: **58,006** lines of code across **204** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 48,799 | 10,875 | 7,974 | 137 |
+| C | 48,810 | 10,877 | 7,975 | 137 |
 | CHeader | 5,019 | 1,892 | 1,206 | 51 |
-| Sql | 3,898 | 857 | 304 | 14 |
+| Sql | 3,899 | 858 | 304 | 14 |
 | Makefile | 202 | 49 | 48 | 1 |
 | Sh | 56 | 22 | 10 | 1 |
 
@@ -32,27 +32,27 @@ Total: **57,994** lines of code across **204** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.30.0` (2026-12-13)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,408 · **Forks**: 162 · **Open issues**: 121 · **Contributors**: 29
+- **Stars**: 4,408 · **Forks**: 162 · **Open issues**: 121 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 43 · **Open PRs**: 1 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 432
+- **Releases**: 74 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 2 | 1 | 2 | 0 | 3 |
-| last60d | 2026-10-29 | 3 | 3 | 1 | 4 | 0 | 6 |
-| 90d | 2026-09-29 | 4 | 5 | 1 | 4 | 0 | 60 |
-| last180d | 2026-07-01 | 5 | 12 | 1 | 5 | 0 | 76 |
-| 360d | 2026-01-02 | 8 | 15 | 1 | 6 | 0 | 88 |
-| last720d | 2025-01-07 | 12 | 17 | 1 | 10 | 0 | 117 |
+| 30d | 2026-11-29 | 2 | 2 | 0 | 2 | 0 | 5 |
+| last60d | 2026-10-30 | 3 | 4 | 0 | 4 | 0 | 8 |
+| 90d | 2026-09-30 | 4 | 6 | 0 | 4 | 0 | 62 |
+| last180d | 2026-07-02 | 5 | 13 | 0 | 5 | 0 | 78 |
+| 360d | 2026-01-03 | 8 | 16 | 0 | 6 | 0 | 90 |
+| last720d | 2025-01-08 | 12 | 18 | 0 | 10 | 0 | 119 |
 
 ## Release assets
 
@@ -64,10 +64,6 @@ Total: **57,994** lines of code across **204** files in the top 5 languages.
 | [sqlean-macos-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-macos-x64.zip) | 544.5 KiB | `native/darwin/x64` |
 | [sqlean-win-x64.zip](https://github.com/nalgeon/sqlean/releases/download/0.30.0/sqlean-win-x64.zip) | 761.3 KiB | `other` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/sqlean). **1** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sqlean` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +73,4 @@ Install metadata for sqlean lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:31:21Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:55:51Z._
